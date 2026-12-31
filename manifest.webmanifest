@@ -1,0 +1,1 @@
+{"name":"우리집 가계부","short_name":"가계부","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f7f4","theme_color":"#f6f7f4","lang":"ko","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"}],"share_target":{"action":"./share","method":"POST","enctype":"multipart/form-data","params":{"title":"title","text":"text"}}}
